@@ -26,6 +26,51 @@ interface ExhibitionWork {
 
 const exhibitionWorkList: ExhibitionWork[] = [
   {
+    title: "Goldberg多面体セルシミュレーション",
+    year: "2026",
+    description: "小さな惑星の水と植生の移り変わりを眺める、セルシミュレーションの習作。Goldberg多面体上で水の流れや蒸発、雲と雨、植生の成長を組み合わせています。地形を塗り替えながら、環境が変化していく様子を観察できます。",
+    links: [
+      { label: "Live site", url: "https://novogrammer.github.io/goldberg-cell-sim-study/" },
+      { label: "Source", url: "https://github.com/novogrammer/goldberg-cell-sim-study" },
+    ],
+  },
+  {
+    title: "Fur Study",
+    year: "2026",
+    description: "Three.jsのTSLを使い、動くしっぽに追従するファー表現を試した習作。ボーンの動きや風による毛の揺れに、毛束や縮れ、光沢と影を組み合わせました。毛の長さや材質、モデルの大きさを変えながら、見た目と動きの関係を比較できます。",
+    links: [
+      { label: "Live site", url: "https://novogrammer.github.io/skinned-mesh-fur-study/" },
+      { label: "Source", url: "https://github.com/novogrammer/skinned-mesh-fur-study" },
+    ],
+  },
+  {
+    title: "3Dレーンレースの習作",
+    year: "2026",
+    description: "チューブ状のコースで障害物を避け、加速ゲートを通りながらタイムを競う3Dゲームの習作。左右のシンプルな操作で楽しめるよう、レーン移動やカメラ、速度感を調整しました。BGM・SEも自作しています。",
+    links: [
+      { label: "Live site", url: "https://novogrammer.github.io/lane-racer-3d-study/" },
+      { label: "Source", url: "https://github.com/novogrammer/lane-racer-3d-study" },
+    ],
+  },
+  {
+    title: "スライディングパズルの習作",
+    year: "2026",
+    description: "猫の美術館を舞台に、色のグラデーションをそろえるパズルの習作。タップとスワイプに対応し、3×3・4×4の盤面で遊べます。BGM・SEも自作し、クリアすると小節の区切りで曲がエンディングへつながります。",
+    links: [
+      { label: "Live site", url: "https://novogrammer.github.io/sliding-puzzle-study/" },
+      { label: "Source", url: "https://github.com/novogrammer/sliding-puzzle-study" },
+    ],
+  },
+  {
+    title: "モグラ叩きの習作",
+    year: "2026",
+    description: "自作BGMのリズムに合わせてモグラが顔を出す、スマートフォン向けゲームの習作。出現場所はプレイごとに変わり、後半ほど出現のリズムが細かくなります。叩いたときの表情や動きに、自作のSEを組み合わせました。",
+    links: [
+      { label: "Live site", url: "https://novogrammer.github.io/whack-a-mole-study/" },
+      { label: "Source", url: "https://github.com/novogrammer/whack-a-mole-study" },
+    ],
+  },
+  {
     title: "Deterministic replay",
     year: "2026",
     description: "物理エンジンの再現性を利用し、ばらばらのパーツが集まると一枚の画像が現れる、不思議な表現を試した作品。好きな画像に差し替えて、同じ動きから自分だけの動画をMP4で書き出せます。",
